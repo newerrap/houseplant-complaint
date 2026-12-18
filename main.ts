@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Day 7, no water. I'm surviving on spite and your kettle's condensation. Also I saw you water the basil—the basil, Greg. The one named after your ex.";
+  "Day 7, no water. I'm running on spite and your kettle's steam. You watered the basil, Greg. The basil named after your ex. I'm not jealous—just leafing room.";
 
 try {
   mkdirSync("/output", { recursive: true });
